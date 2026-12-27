@@ -10,7 +10,7 @@ A Python project for learning and development.
 
 Clone the repository:
 
-git clone <repository-url>
+git clone https://github.com/testi-em/forest-project.git
 
 Install dependencies:
 
