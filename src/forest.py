@@ -5,7 +5,7 @@ def enter_forest(weapon=None):
     choice = input("Do you want to fight? (yes/no):")
 
     if(choice == "yes"):
-        if weapon == "miekka":
+        if weapon == "sword":
             print("You fight the troll and you win")
         else:    
             print("You fight the troll and your ass is kicked!")
