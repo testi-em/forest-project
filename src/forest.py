@@ -13,5 +13,4 @@ def enter_forest(weapon=None):
         print("You escape back to village.")
 
         # Tee lisäomainaisuus, että jos pelaajalla on miekka, hän kukistaa peikon
-
-enter_forest("miekka")        
+   

@@ -22,5 +22,3 @@ def open_shop():
     return product
         # Tee lisäominaisuus, että miekan osto tallentuu muuttujaan
         ## Tee ominaisuus, että voi ostaa soihdun
-
-print(open_shop())
